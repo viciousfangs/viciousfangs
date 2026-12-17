@@ -11,7 +11,7 @@
 <br>
 
 <p align="left">
-  <a href="https://rentry.org/viciousfangs">
+  <a href="https://rentry.org/viciousfangss">
     <img src="https://files.catbox.moe/t5grcx.png" width="310" />
   </a>
   <br><br>
